@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Pressure Test — How manipulation works, and how to answer it</title>
+<meta name="description" content="A 121-page field guide to the twelve levers manipulation runs on, the tell that gives each one away, and the words to answer it in the moment. By Adrian Voss, Atlas Quill Press.">
+<meta property="og:title" content="The Pressure Test — How manipulation works, and how to answer it">
+<meta property="og:description" content="Twelve levers, forty scripts, and four questions that buy you time. Book one of The Pressure Test series.">
+<meta property="og:type" content="book">
+<meta property="og:image" content="cover.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800;900&family=Source+Serif+4:ital,wght@0,400;1,400&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#f4efe6;
+    --paper-2:#ece5d8;
+    --ink:#17140f;
+    --ink-soft:#4a443b;
+    --red:#b03a2a;
+    --line:#d5cbb9;
+    --max:1080px;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0;
+    background:var(--paper);
+    color:var(--ink);
+    font-family:"Archivo",-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;
+    font-size:18px;
+    line-height:1.62;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+  .narrow{max-width:720px}
+  a{color:var(--ink)}
+  p{margin:0 0 18px}
+
+  /* header */
+  .top{border-bottom:1px solid var(--line);background:var(--paper)}
+  .top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:16px;padding-bottom:16px}
+  .press{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--ink-soft);font-weight:600}
+  .top a.buy-mini{
+    font-size:13px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;
+    color:var(--paper);background:var(--ink);text-decoration:none;
+    padding:10px 16px;border-radius:2px;white-space:nowrap;
+  }
+  .top a.buy-mini:hover{background:var(--red)}
+
+  /* hero */
+  .hero{padding:56px 0 20px}
+  .hero .wrap{display:grid;grid-template-columns:340px 1fr;gap:56px;align-items:start}
+  .cover img{width:100%;height:auto;display:block;box-shadow:0 18px 40px rgba(23,20,15,.22)}
+  .eyebrow{
+    font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:var(--red);
+    font-weight:800;margin:0 0 18px
+  }
+  h1{
+    font-family:"Archivo",sans-serif;
+    font-weight:900;font-size:clamp(46px,7vw,76px);line-height:.92;
+    letter-spacing:-.02em;text-transform:uppercase;margin:0 0 18px
+  }
+  .sub{
+    font-family:"Source Serif 4",Georgia,serif;font-style:italic;font-weight:400;
+    font-size:clamp(21px,2.4vw,26px);line-height:1.32;margin:0 0 22px;color:var(--ink)
+  }
+  .hero p.lead{font-size:19px;color:var(--ink-soft);max-width:34em}
+  .rule{width:64px;height:3px;background:var(--red);margin:26px 0}
+
+  .cta{display:inline-flex;align-items:center;gap:14px;text-decoration:none;background:var(--red);color:#fff;
+    font-weight:800;font-size:17px;letter-spacing:.02em;padding:17px 26px;border-radius:2px}
+  .cta:hover{background:var(--ink)}
+  .cta span.price{background:rgba(0,0,0,.16);padding:3px 9px;border-radius:2px;font-size:15px}
+  .cta-note{font-size:14px;color:var(--ink-soft);margin:12px 0 0}
+
+  /* sections */
+  section{padding:46px 0}
+  .band{background:var(--paper-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  h2{
+    font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:var(--red);
+    font-weight:800;margin:0 0 22px
+  }
+  .big{
+    font-family:"Archivo",sans-serif;font-weight:800;font-size:clamp(26px,3.4vw,36px);
+    line-height:1.18;letter-spacing:-.01em;margin:0 0 22px;text-transform:none
+  }
+  blockquote{
+    margin:0 0 26px;padding:0 0 0 22px;border-left:3px solid var(--red);
+    font-family:"Source Serif 4",Georgia,serif;font-size:22px;line-height:1.45;font-style:italic
+  }
+
+  /* four questions */
+  .questions{counter-reset:q;list-style:none;padding:0;margin:0 0 22px}
+  .questions li{
+    counter-increment:q;position:relative;padding:14px 0 14px 62px;
+    border-bottom:1px solid var(--line);font-size:20px;font-weight:600
+  }
+  .questions li:last-child{border-bottom:none}
+  .questions li::before{
+    content:counter(q);position:absolute;left:0;top:12px;
+    width:38px;height:38px;border:2px solid var(--ink);border-radius:50%;
+    display:flex;align-items:center;justify-content:center;
+    font-size:16px;font-weight:800
+  }
+
+  /* contents */
+  .contents{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+  .part{margin:0 0 30px}
+  .part h3{
+    font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--ink-soft);
+    margin:0 0 12px;font-weight:800;border-bottom:1px solid var(--line);padding-bottom:8px
+  }
+  .part ol{list-style:none;margin:0;padding:0;font-size:16px;line-height:1.85;color:var(--ink-soft)}
+  .part ol li{display:flex;gap:10px}
+  .part ol li b{color:var(--ink);font-weight:600}
+
+  /* for / not for */
+  .two{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+  .card{border:1px solid var(--line);padding:26px 26px 8px;background:var(--paper)}
+  .band .card{background:var(--paper)}
+  .card h3{font-size:12px;letter-spacing:.18em;text-transform:uppercase;margin:0 0 16px;font-weight:800}
+  .card.yes h3{color:var(--red)}
+  .card.no h3{color:var(--ink-soft)}
+  .card ul{margin:0 0 14px;padding-left:20px;font-size:16px;line-height:1.7;color:var(--ink-soft)}
+  .card li{margin-bottom:10px}
+
+  /* buy */
+  .buy{padding:64px 0 72px;text-align:center}
+  .buy .price-line{font-size:15px;letter-spacing:.18em;text-transform:uppercase;color:var(--ink-soft);font-weight:700;margin:0 0 10px}
+  .buy h2.big{color:var(--ink);margin-bottom:30px;max-width:22em;margin-left:auto;margin-right:auto}
+  .buy .cta{font-size:19px;padding:20px 34px}
+  .buy .meta{font-size:14px;color:var(--ink-soft);margin-top:16px}
+  .buy .meta a{color:var(--ink-soft)}
+
+  footer{border-top:1px solid var(--line);padding:28px 0 40px;font-size:13px;color:var(--ink-soft)}
+  footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+  footer a{color:var(--ink-soft)}
+
+  @media (max-width:520px){
+    .press{font-size:10px;letter-spacing:.12em;line-height:1.35;max-width:150px}
+    .top a.buy-mini{font-size:12px;padding:9px 12px}
+    .wrap{padding:0 18px}
+  }
+  @media (max-width:820px){
+    .hero .wrap{grid-template-columns:1fr;gap:32px}
+    .cover{max-width:260px}
+    .contents,.two{grid-template-columns:1fr;gap:28px}
+    section{padding:36px 0}
+    body{font-size:17px}
+  }
+</style>
+</head>
+<body>
+
+<div class="top">
+  <div class="wrap">
+    <div class="press">Atlas Quill Press</div>
+    <a class="buy-mini" href="https://tmbtp.gumroad.com/l/rqvog">Get the book · $13.99</a>
+  </div>
+</div>
+
+<div class="hero">
+  <div class="wrap">
+    <div class="cover">
+      <img src="cover.jpg" alt="Cover of The Pressure Test by Adrian Voss: a gauge with a red needle on a cream background.">
+    </div>
+    <div>
+      <p class="eyebrow">The Pressure Test Series · Book One</p>
+      <h1>The Pressure Test</h1>
+      <p class="sub">How manipulation works, and how to answer it</p>
+      <p class="lead">A 121-page field guide to the dozen levers that decide conversations for you: the deadline, the vanishing offer, the small yes, the false fork, the fog. Each one comes with the tell that gives it away and the words to answer it while it is happening.</p>
+      <div class="rule"></div>
+      <a class="cta" href="https://tmbtp.gumroad.com/l/rqvog">Get the book <span class="price">$13.99</span></a>
+      <p class="cta-note">One payment. Instant download through Gumroad.</p>
+    </div>
+  </div>
+</div>
+
+<section>
+  <div class="wrap narrow">
+    <h2>The conversation you still think about</h2>
+    <blockquote>Some conversations are built to end a particular way.</blockquote>
+    <p>Not the big obvious ones. A smaller one. A job you took and later could not explain to yourself. A loan you co-signed. A deal that looked good on a Tuesday and strange by Friday. A friend who asked for something and somehow made refusing feel like a character flaw.</p>
+    <p>You have probably replayed it. You may have decided that you were stupid, or too trusting, or too soft. You were none of those things. You were in a conversation that had been built, in advance, to end the way it ended. There is a craft to that, it is learnable, and most of the people using it would not describe themselves as manipulators at all.</p>
+    <p>They are a colleague protecting his budget, a salesperson with a quota, a relative who needs money, a manager who has learned that urgency works. Ordinary people, ordinary motives, and a small set of moves that happen to work.</p>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap narrow">
+    <h2>What you get for each lever</h2>
+    <p class="big">Twelve moves, four things each. The move, why it works on you, the tell, and the words.</p>
+    <p>Manipulation looks endlessly varied because the surface changes: the industry, the vocabulary, the relationship, the medium. The machinery underneath is narrow. This book works through twelve of them, and for every one you get the same four things.</p>
+    <ul>
+      <li><b>How the move is actually run</b>, in the order it usually happens.</li>
+      <li><b>Why it works on an ordinary mind</b>, tied to the research and honest about what the research does not prove.</li>
+      <li><b>The tell</b> that gives it away while the conversation is still happening.</li>
+      <li><b>The words to say</b> when you spot it, short enough to remember under pressure.</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <div class="wrap narrow">
+    <h2>Start with the four questions</h2>
+    <p class="big">The instrument the book is named after.</p>
+    <ol class="questions">
+      <li>What exactly is being asked of me?</li>
+      <li>What happens if I say no right now?</li>
+      <li>Who benefits from me deciding before I have thought?</li>
+      <li>What would I choose with a week and no one watching?</li>
+    </ol>
+    <p>They fit in a pocket and they work in almost any setting, from a car showroom to a family kitchen. The book shows you how to run them without turning into a person who cross-examines a waiter, and what to do with the answer when the cold answer and the hot answer turn out to be different.</p>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <h2>What is inside</h2>
+    <div class="contents">
+      <div>
+        <div class="part">
+          <h3>Part One · The Mechanics</h3>
+          <ol>
+            <li><b>Your Brain Is Not Slow</b></li>
+            <li><b>The Pressure Test</b></li>
+            <li><b>The Line</b></li>
+            <li><b>The Operators</b></li>
+          </ol>
+        </div>
+        <div class="part">
+          <h3>Part Two · The Twelve Levers</h3>
+          <ol>
+            <li><b>One</b> The Deadline</li>
+            <li><b>Two</b> The Vanishing Offer</li>
+            <li><b>Three</b> The Small Yes</li>
+            <li><b>Four</b> The Mirror</li>
+            <li><b>Five</b> The Debt</li>
+            <li><b>Six</b> The Small Shame</li>
+            <li><b>Seven</b> The Consistency Trap</li>
+            <li><b>Eight</b> The Crowd</li>
+            <li><b>Nine</b> The White Coat</li>
+            <li><b>Ten</b> The Insider</li>
+            <li><b>Eleven</b> The False Fork</li>
+            <li><b>Twelve</b> The Fog</li>
+          </ol>
+        </div>
+      </div>
+      <div>
+        <div class="part">
+          <h3>Part Three · Field Work</h3>
+          <ol>
+            <li><b>Four Worked Examples</b></li>
+            <li><b>Reading the Room in Real Time</b></li>
+            <li><b>The Four Moves, and Forty Scripts</b></li>
+            <li><b>When It Is Someone You Love</b></li>
+            <li><b>Getting Out</b></li>
+            <li><b>Thirty Days of Practice</b></li>
+          </ol>
+        </div>
+        <div class="part">
+          <h3>Appendices</h3>
+          <ol>
+            <li><b>A</b> The Twelve Levers at a Glance</li>
+            <li><b>B</b> The Pressure Log</li>
+            <li><b>C</b> The Evidence, and What It Does Not Prove</li>
+          </ol>
+        </div>
+        <div class="part">
+          <h3>The book</h3>
+          <ol>
+            <li>121 pages</li>
+            <li>Three parts and three appendices</li>
+            <li>Published by Atlas Quill Press, 2026</li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Who it is for</h2>
+    <div class="two">
+      <div class="card yes">
+        <h3>Read it if</h3>
+        <ul>
+          <li>You have left a conversation wondering how you ended up agreeing, and you would like that to stop happening.</li>
+          <li>You deal with sales conversations, contracts, a manager who uses urgency, or a family member who uses guilt.</li>
+          <li>You want to notice the move while it is happening, not on the walk home.</li>
+          <li>You want words to say that are short enough to survive the moment.</li>
+        </ul>
+      </div>
+      <div class="card no">
+        <h3>Leave it if</h3>
+        <ul>
+          <li>You want to get better at controlling people. The book says plainly that a reader who finishes it better at cornering people has read it wrong.</li>
+          <li>You want a label for your ex, your boss or your mother. It gives you behaviour to observe, not a diagnosis to hand out.</li>
+          <li>You want a promise of immunity. Nobody gets immunity. What you can build is a delay and a habit of using it.</li>
+          <li>You are looking for therapy, legal advice or medical advice. It is none of those.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap narrow">
+    <h2>What it will not do</h2>
+    <p>The book states its own limits early, and they are worth reading before you buy.</p>
+    <p>It will not teach you to run these moves on other people. It will not hand out diagnoses. It will not claim you can spot a liar by watching his face, because the research says you cannot do better than a coin toss with a small edge. Every study it leans on is named in the back with its limits attached, and there are no invented studies and no fake credentials.</p>
+    <p>If you are in danger, the first thing the book tells you is to contact your local emergency number or a domestic abuse service in your country. A book is not a substitute for one.</p>
+  </div>
+</section>
+
+<section class="buy">
+  <div class="wrap narrow">
+    <p class="price-line">One book · One price</p>
+    <h2 class="big">$13.99. Buy it once, keep it, and read the appendices the next time a conversation goes badly.</h2>
+    <p><a class="cta" href="https://tmbtp.gumroad.com/l/rqvog">Get The Pressure Test <span class="price">$13.99</span></a></p>
+    <p class="meta">Secure checkout on Gumroad · 121 pages · Book one of The Pressure Test series<br>Published by Atlas Quill Press · Written by Adrian Voss</p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div>© 2026 Adrian Voss · Atlas Quill Press</div>
+    <div><a href="https://tmbtp.gumroad.com/">All books in the store</a></div>
+  </div>
+</footer>
+
+</body>
+</html>
